@@ -25,14 +25,11 @@
         height: auto;
     }
 
-    .bars
-    {
-        font-size: 25px;
-    }
-
     .bars-div
     {
         margin-top: 20px;
+        margin-right: 15px;
+        display: block;
     }
 
     .clip-div
@@ -118,16 +115,6 @@
         font-size: 35px;
     }
 
-
-
-
-
-
-
-
-
-
-
     .text p {
         width: 90%;
     }
@@ -157,17 +144,6 @@
 
     section .carousel-product
     {
-       /* min-width: 24%;
-    height: 95%;
-    background-color: white;
-    margin: 0 20px 0 0;
-    border-radius: 20px;
-    position: relative;
-    left: 0;
-    transition: 0.5s;
-    align-items: center;
-    justify-content: center; */
-    
       min-width: 80%;
       height: auto;
       margin-bottom: 15%;
@@ -198,5 +174,76 @@
         width: 80%;
 
     }
+
+        
+    .sidebar
+    {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 100vh;
+        width: 250px;
+        z-index: 999;
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+    }
+
+    .sidebar li
+    {
+        width: 100%;
+    }
+
+    .sidebar a
+    {
+        width: 100%;
+        cursor: pointer;
+    }
+
+    .nav-close, .nav-menu
+    {
+        margin-left: -25px;
+        margin-top: 10px;
+        cursor: pointer;
+        font-size: 25px;
+    }
+
+    ul{
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  li{
+    height: 50px;
+    margin-bottom: 15px;
+}
+
+ a 
+{
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+a:hover{
+    background-color: lightgray;
+}
+
+li:first-child
+{
+    margin-right: auto;
+    
+}
+
 } 
  

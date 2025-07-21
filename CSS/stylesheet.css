@@ -236,7 +236,7 @@
       .price-div
       {
         width: 270px;
-        height: 120px;
+        height: 140px;
         padding-top: 15px;
         padding-left: 5px;
       }
@@ -449,7 +449,7 @@
       {
         width: 100%;
         height: auto;
-        background-color: lightgrey;
+        background-color: black;
         margin-top: 3%;
         padding-top: 10px;
         display: flex;
@@ -459,9 +459,10 @@
 
       .logo-write
       {
-        width: 350px;
+        width: 300px;
         height: 350px;
         margin-left: 20px;
+        padding-left: 5px;
       }
 
       .logo-in
@@ -475,14 +476,14 @@
       {
         font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
         font-size: 15px;
-        color: gray;
+        color: white;
         font-weight: 500;
         letter-spacing: 0.3px;
       }
 
       .social-write
       {
-        color: black;
+        color: white;
         font-size: 18px;
         font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
         
@@ -502,24 +503,15 @@
       {
         font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
         font-size: 20px;
-        color: black;
+        color: gold;
       }
 
-      .hrIn
-      {
-        width: 110px; 
-        height: 1px; 
-        background-color: black; 
-        color: black; 
-        border: none; 
-        margin-left: -1px;
-      }
-
-      .the-list
+      .the-list 
       {
        margin-bottom: 25px;
-       color: gray;
+       color: white;
        transition: color 0.7s ease-in-out;
+       text-decoration: none;
       }
       
       .the-list:hover
@@ -540,31 +532,10 @@
       .customer-write
       {
         font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-        color: black;
+        color: gold;
         font-size: 20px;
       }
 
-      .hrCu
-      {
-        width: 100px; 
-        height: 1px; 
-        background-color: black; 
-        color: black; 
-        border: none; 
-        margin-left: -1px; 
-      }
-
-      .the-list2
-      {
-       margin-bottom: 25px;
-       color: gray;
-       transition: color 0.7s ease-in-out;
-      }
-      
-      .the-list2:hover
-      {
-        color: gold;
-      }
 
       .account-div
       {
@@ -576,34 +547,16 @@
         padding-top: 3%;
       }
 
-      .hrAcct
+      .phone
       {
-        width: 110px; 
-        height: 1px; 
-        background-color: black; 
-        color: black; 
-        border: none; 
-        margin-left: -1px; 
-      }
-
-      .the-list3
-      {
-       margin-bottom: 25px;
-       color: gray;
-       transition: color 0.7s ease-in-out;
-      }
-      
-      .the-list3:hover
-      {
-        color: gold;
+        margin-left: 8px;
       }
 
       .account-write
       {
         font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
         font-size: 20px;
-        color: black; 
-        
+        color: gold; 
       }
 
       /* .carousel-container-div::-webkit-scrollbar
@@ -964,7 +917,7 @@ section::-webkit-scrollbar
 
 section .carousel-product
 {
-    min-width: 24%;
+    min-width: 22%;
     height: 95%;
     background-color: white;
     margin: 0 20px 0 0;
@@ -1021,8 +974,33 @@ small{
     width: 70px;
 }
 
+.bars-div
+{
+  display: none;
+}
+
+.foot-link
+{
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.wrap-foot-links
+{
+  width: 150px;
+  height: 40px;
+  /* background-color: white; */
+  display: flex;
+  flex-flow: wrap row;
+  color: black;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
 .social-a
 {
   text-decoration: none;
-  color: black;
+  color: white;
+  font-size: 20px;
+  margin: auto;
 }

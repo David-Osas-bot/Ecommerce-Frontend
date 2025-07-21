@@ -100,6 +100,20 @@
                 icon.classList.add('bi-heart-fill');
             }
         }
+
+
+
+         function showSidebar()
+        {
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+
+        function hideSidebar()
+        {
+             const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
     </script>
 </head>
 <body>
@@ -117,10 +131,14 @@
                 <img src="images/LOGO.png" class="logo-img">
             </div>
 
-
-            <div class="bars-div">
-                <span class="fa fa-bars bars"></span>
-            </div>
+            <ul class="sidebar">
+                <li  onclick="hideSidebar()"><span class="fa fa-times nav-close"></span></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Login</a></li>
+            </ul>
          </div>
 
 
@@ -283,6 +301,11 @@
             </div>
         </div>
         <!-- The Icons ends here....... -->
+
+        
+            <div class="bars-div">
+                <span class="fa fa-bars nav-menu" onclick="showSidebar()"></span>
+            </div>
     </header>
     <!-- The header ends here -->
 
@@ -350,7 +373,7 @@
                     
                         <div class="card-body">
                             <h5 class="card-title"></h5>
-                            <p class="card-text">Some quick example text to build on the card title</p>
+                            <p class="card-text">Step into style with every stride.</p>
                             <a href="#" class="view-more-a">
                                 <button class="view-more-btn">view more</button>
                             </a>
@@ -371,7 +394,7 @@
                     
                         <div class="card-body">
                             <h5 class="card-title"></h5>
-                            <p class="card-text">Some quick example text to build on the card title</p>
+                            <p class="card-text">Build for comfort, made to impress.</p>
                             <a href="#" class="view-more-a">
                                 <button class="view-more-btn">view more</button>
                             </a>
@@ -398,7 +421,7 @@
 
             <div class="price-div">
                 <!-- <button class="like-btn" onclick="toggleLike(this)">&#9825;</button> -->
-                 <span class="price-detail">Black T-shirt that speaks Class.</span><br>
+                 <span class="price-detail">Plain Black T-Shirt</span><br>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
@@ -406,7 +429,7 @@
                  <span class="fa fa-star-half-alt star margin"></span>
                   <button class="like-btn" onclick="toggleLike(this)"><i class="bi bi-heart"></i></button>
                   <br>
-                  <span class="price-detail">$150</span>
+                  <span class="price-detail">$20</span>
                   <br>
                   <button class="cart-btn">Add to Cart</button>
 
@@ -419,7 +442,7 @@
                 <img src="images/T-shirt 2.jpeg" class="product-img">
             </div>
             <div class="price-div">
-              <span class="price-detail">Black T-shirt that speaks Class.</span><br>
+              <span class="price-detail">Graphic T-Shirt -- <i>Sorry I'm Late</i>.</span><br>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
@@ -427,7 +450,7 @@
                  <span class="fa fa-star-half-alt star margin"></span>
                   <button class="like-btn" onclick="toggleLike(this)"><i class="bi bi-heart"></i></button>
                   <br>
-                  <span class="price-detail">$150</span>
+                  <span class="price-detail">$25</span>
                   <br>
                   <button class="cart-btn">Add to Cart</button>  
             </div>
@@ -440,7 +463,7 @@
                 <img src="images/T-shirt 3.jpeg" class="product-img">
             </div>
             <div class="price-div">
-                <span class="price-detail">Black T-shirt that speaks Class.</span><br>
+                <span class="price-detail">Men's Lightweight White Bomber Jacket</span><br>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
@@ -448,7 +471,7 @@
                  <span class="fa fa-star-half-alt star margin"></span>
                   <button class="like-btn" onclick="toggleLike(this)"><i class="bi bi-heart"></i></button>
                   <br>
-                  <span class="price-detail">$150</span>
+                  <span class="price-detail">$70</span>
                   <br>
                   <button class="cart-btn">Add to Cart</button>  
             </div>
@@ -459,7 +482,7 @@
                 <img src="images/T-shirt 4.jpeg" class="product-img">
             </div>
             <div class="price-div">
-                <span class="price-detail">Black T-shirt that speaks Class.</span><br>
+                <span class="price-detail">Men's Zip-Up Bomber Jacket - Grey with Black Trim</span><br>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
@@ -467,7 +490,7 @@
                  <span class="fa fa-star-half-alt star margin"></span>
                   <button class="like-btn" onclick="toggleLike(this)"><i class="bi bi-heart"></i></button>
                   <br>
-                  <span class="price-detail">$150</span>
+                  <span class="price-detail">$80</span>
                   <br>
                   <button class="cart-btn">Add to Cart</button>  
             </div>
@@ -478,7 +501,7 @@
                 <img src="images/Hoody 2.jpeg" class="product-img">
             </div>
             <div class="price-div">
-                <span class="price-detail">Black T-shirt that speaks Class.</span><br>
+                <span class="price-detail">Basic Black Pullover Hoodie</span><br>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
@@ -486,7 +509,7 @@
                  <span class="fa fa-star-half-alt star margin"></span>
                   <button class="like-btn" onclick="toggleLike(this)"><i class="bi bi-heart"></i></button>
                   <br>
-                  <span class="price-detail">$150</span>
+                  <span class="price-detail">$40</span>
                   <br>
                   <button class="cart-btn">Add to Cart</button>  
             </div>
@@ -497,7 +520,7 @@
                 <img src="images/Hoody.jpeg" class="product-img">
             </div>
             <div class="price-div">
-                <span class="price-detail">Black T-shirt that speaks Class.</span><br>
+                <span class="price-detail">Gothic Heart Web Graphic Hoodie</span><br>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
@@ -505,7 +528,7 @@
                  <span class="fa fa-star-half-alt star margin"></span>
                   <button class="like-btn" onclick="toggleLike(this)"><i class="bi bi-heart"></i></button>
                   <br>
-                  <span class="price-detail">$150</span>
+                  <span class="price-detail">$55</span>
                   <br>
                   <button class="cart-btn">Add to Cart</button>
             </div>
@@ -516,7 +539,7 @@
                 <img src="images/Bag.jpeg" class="product-img">
             </div>
             <div class="price-div">
-                <span class="price-detail">Black T-shirt that speaks Class.</span><br>
+                <span class="price-detail">Gothic Streetwear Chest Bag</span><br>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
@@ -524,7 +547,7 @@
                  <span class="fa fa-star-half-alt star margin"></span>
                   <button class="like-btn" onclick="toggleLike(this)"><i class="bi bi-heart"></i></button>
                   <br>
-                  <span class="price-detail">$150</span>
+                  <span class="price-detail">$35</span>
                   <br>
                   <button class="cart-btn">Add to Cart</button>  
             </div>
@@ -535,7 +558,7 @@
                 <img src="images/Bag 2.jpeg" class="product-img">
             </div>
             <div class="price-div">
-                <span class="price-detail">Black T-shirt that speaks Class.</span><br>
+                <span class="price-detail">Monogram Shoulder Sling Bag.</span><br>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
@@ -543,7 +566,7 @@
                  <span class="fa fa-star-half-alt star margin"></span>
                   <button class="like-btn" onclick="toggleLike(this)"><i class="bi bi-heart"></i></button>
                   <br>
-                  <span class="price-detail">$150</span>
+                  <span class="price-detail">$40</span>
                   <br>
                   <button class="cart-btn">Add to Cart</button>  
             </div>
@@ -676,7 +699,7 @@
                 <img src="images/Nike 3.jpeg" class="product-img">
             </div>
             <div class="price-div">
-                <span class="price-detail">Black T-shirt that speaks Class.</span><br>
+                <span class="price-detail">Nike Air Jordan 8 "Playoffs"</span><br>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
@@ -684,7 +707,7 @@
                  <span class="fa fa-star-half-alt star margin"></span>
                   <button class="like-btn" onclick="toggleLike(this)"><i class="bi bi-heart"></i></button>
                   <br>
-                  <span class="price-detail">$150</span>
+                  <span class="price-detail">$210</span>
                   <br>
                   <button class="cart-btn">Add to Cart</button>  
             </div>
@@ -695,7 +718,7 @@
                 <img src="images/NIke 4.jpeg" class="product-img">
             </div>
             <div class="price-div">
-                <span class="price-detail">Black T-shirt that speaks Class.</span><br>
+                <span class="price-detail">Nike Shox TL Black/White</span><br>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
@@ -703,7 +726,7 @@
                  <span class="fa fa-star-half-alt star margin"></span>
                   <button class="like-btn" onclick="toggleLike(this)"><i class="bi bi-heart"></i></button>
                   <br>
-                  <span class="price-detail">$150</span>
+                  <span class="price-detail">$180</span>
                   <br>
                   <button class="cart-btn">Add to Cart</button>  
             </div>
@@ -714,7 +737,7 @@
                 <img src="images/Nike 5.jpeg" class="product-img">
             </div>
             <div class="price-div">
-                 <span class="price-detail">Black T-shirt that speaks Class.</span><br>
+                 <span class="price-detail">Nike Air Max 720 Triple Black</span><br>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
                  <span class="fa fa-star star"></span>
@@ -722,7 +745,7 @@
                  <span class="fa fa-star-half-alt star margin"></span>
                   <button class="like-btn" onclick="toggleLike(this)"><i class="bi bi-heart"></i></button>
                   <br>
-                  <span class="price-detail">$150</span>
+                  <span class="price-detail">$130</span>
                   <br>
                   <button class="cart-btn">Add to Cart</button>  
             </div>
@@ -1077,84 +1100,85 @@
                     <b>G-shopping</b>
                     provides a premium experience for <br><br>Trendsetters - Where Style Meets Savings.
                     <br><br>
-                    Best choice for your online store. Let purchase it<br><br> to enjoy now
+                    Best choice for your online store. Let purchase it to enjoy now.
                 </span>
 
                 <br><br>
                 <span class="social-write">
-                    Social:
+                    Socials:
                 </span>
                
 
-                <a href="http://www.facebook.com" target="#" class="social-a">
-                    <span class="fab fa-facebook-square"></span>
-                </a>
+                <div class="wrap-foot-links">
+                    <div class="foot-link-div">  
+                        <a href="http://www.facebook.com" target="#" class="social-a">
+                            <span class="fab fa-facebook-square"></span>
+                        </a>
+                    </div> 
+                    
+                    <div class="foot-link-div">
+                        <a href="http://www.instagram.com" target="#"  class="social-a">
+                            <span class="fab fa-instagram"></span>
+                        </a>
+                    </div>
 
-                
 
-                <a href="http://www.instagram.com" target="#"  class="social-a">
-                    <span class="fab fa-instagram"></span>
-                </a>
-                
-                
-                <a href="www.twitter.com" target="#" class="social-a">
-                    <span class="fab fa-twitter"></span>
-                </a>       
+                    <div class="foot-link-div">
+                        <a href="www.twitter.com" target="#" class="social-a">
+                            <span class="fab fa-twitter"></span>
+                        </a>       
+                    </div>
 
-                <a href="www.whatsapp.com" target="#" class="social-a">
-                    <span class="fab fa-whatsapp"></span>
-                </a>
-        
+                    <div class="foot-link-div">
+                        <a href="www.whatsapp.com" target="#" class="social-a">
+                            <span class="fab fa-whatsapp"></span>
+                        </a>
+                    </div>
+                </div>
         </div>
 
         <div class="inform-div">
             <span class="inform-write">
-                Information
+                Services
             </span>
-            <hr class="hrIn">
 
             <br><br>
 
             <ul">
-                <li class="the-list">About us</li>
-                <li class="the-list">Delivery Information</li>
-                <li class="the-list">Terms & Conditions</li>
-                <li class="the-list">Returns and Refunds</li>
-                <li class="the-list">Help Center</li>
+                <a href="#" class="foot-link"><li class="the-list">Next level Designs</li></a>
+                <a href="#" class="foot-link"><li class="the-list">Delivery Information</li></a>
+                <a href="#" class="foot-link"><li class="the-list">Fashion</li></a>
+                <a href="#" class="foot-link"><li class="the-list">Clothing and Accessories</li></a>
             </ul>
         </div>
 
         <div class="customer-div">
             <span class="customer-write">
-                Customer
+                Links
             </span>
-            <hr class="hrCu">
-
+    
             <br><br>
 
             <ul">
-                <li class="the-list2">About us</li>
-                <li class="the-list2">Delivery Information</li>
-                <li class="the-list2">Terms & Conditions</li>
-                <li class="the-list2">Returns and Refunds</li>
-                <li class="the-list2">Help Center</li>
+                <a href="#" class="foot-link"><li class="the-list">Home</li></a>
+                <a href="#" class="foot-link"><li class="the-list">Pages</li></a>
+                <a href="#" class="foot-link"><li class="the-list">Shop</li></a>
+                <a href="#" class="foot-link"><li class="the-list">LookBook</li></a>
+                <a href="Contact.html" class="foot-link"><li class="the-list">Contact</li></a>
             </ul>
         </div>
 
         <div class="account-div">
             <span class="account-write">
-                My Account
+                Contact
             </span>
-            <hr class="hrAcct">
 
             <br><br>
 
             <ul">
-                <li class="the-list3">About us</li>
-                <li class="the-list3">Delivery Information</li>
-                <li class="the-list3">Terms & Conditions</li>
-                <li class="the-list3">Returns and Refunds</li>
-                <li class="the-list3">Help Center</li>
+                <a href="#" class="foot-link"><li class="the-list">No 2, Abija Street,</li></a>
+                <a href="#" class="foot-link the-list">&nbsp;&nbsp;&nbsp;&nbsp;Satellite Town,</a><br>
+                <a href="#" class="foot-link the-list">&nbsp;&nbsp;&nbsp;&nbsp;Lagos.</a>
             </ul>
         </div>
     </footer>
