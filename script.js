@@ -123,6 +123,75 @@
 // span[0].onclick = () => { left_mover(); }
 
 
+    // var imgArray = new Array(8);
+    // var index = 0;
+
+    // function cycle()
+    // {
+    //   document.banner.src = imgArray[index].src;
+    //   index++;
+    //   if(index > 7)
+    // {
+    //   index = 0;
+    // }
+    // setTimeout("cycle()", 2000)
+    // return;
+    // }
+
+    // function startup()
+    // {
+    //   imgArray[0] = new Image
+    //   imgArray[0].src = "zzz.jpg"
+    //   imgArray[1] = new Image
+    //   imgArray[1].src = "pikky9.jpg"
+    //   imgArray[2] = new Image
+    //   imgArray[2].src = "video.mp4"
+    //   imgArray[3] = new Image
+    //   imgArray[3].src = "pikky3.jpeg"
+    //   imgArray[4] = new Image
+    //   imgArray[4].src = "pikky5.jpg"
+    //   imgArray[5] = new Image
+    //   imgArray[5].src = "pikky6.webp"
+    //   imgArray[6] = new Image
+    //   imgArray[6].src = "pikky7.jpg"
+    //   imgArray[7] = new Image
+    //   imgArray[7].src = "pikky8.webp"
+    //   cycle();
+    //   return;
+    // }
+
+
+
+    //        $(document).ready(function()
+    //         {
+    //             $("#set").click(function()
+    //             {
+    //                 $("#mobile-div").toggle(500);
+    //             })
+    //                 })
+    //     &#10084
+
+
+        function toggleLike(btn)
+        {
+            const icon = btn.querySelector('i');
+            if(btn.classList.contains('liked'))
+            {
+                btn.classList.remove('liked');
+
+                icon.classList.remove('&#10084');
+                icon.classList.add('&#9825');
+            }else
+            {
+                btn.classList.add('liked');
+                icon.classList.remove('&#9825');
+                icon.classList.add('&#10084');
+            }
+        }
+
+
+
+
 
 let spans = document.querySelectorAll('.span'); // Assuming buttons have class="span"
 let products = document.getElementsByClassName('carousel-product');
@@ -160,3 +229,36 @@ if (spans.length >= 2) {
     spans[1].addEventListener('click', right_mover);
     spans[0].addEventListener('click', left_mover);
 }
+
+
+// The like and unlike button
+ function toggleLike(btn)
+        {
+            const icon = btn.querySelector('i');
+            if(btn.classList.contains('liked'))
+            {
+                btn.classList.remove('liked');
+
+                icon.classList.remove('bi-heart-fill');
+                icon.classList.add('bi-heart');
+            }else
+            {
+                btn.classList.add('liked');
+                icon.classList.remove('bi-heart');
+                icon.classList.add('bi-heart-fill');
+            }
+        }
+
+
+
+         function showSidebar()
+        {
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+
+        function hideSidebar()
+        {
+             const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }

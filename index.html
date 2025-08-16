@@ -10,111 +10,7 @@
     <script src="jquery/jquery-3.6.3.min.js"></script>
     <script src="jquery/jquery-ui-1.13.2/jquery-ui-1.13.2/jquery-ui.js"></script>
    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
-    
-    <title>Blessing's Website</title>
-
-    <!-- <script>
-        var imgArray = new Array(8);
-    var index = 0;
-
-    function cycle()
-    {
-      document.banner.src = imgArray[index].src;
-      index++;
-      if(index > 7)
-    {
-      index = 0;
-    }
-    setTimeout("cycle()", 2000)
-    return;
-    }
-
-    function startup()
-    {
-      imgArray[0] = new Image
-      imgArray[0].src = "zzz.jpg"
-      imgArray[1] = new Image
-      imgArray[1].src = "pikky9.jpg"
-      imgArray[2] = new Image
-      imgArray[2].src = "video.mp4"
-      imgArray[3] = new Image
-      imgArray[3].src = "pikky3.jpeg"
-      imgArray[4] = new Image
-      imgArray[4].src = "pikky5.jpg"
-      imgArray[5] = new Image
-      imgArray[5].src = "pikky6.webp"
-      imgArray[6] = new Image
-      imgArray[6].src = "pikky7.jpg"
-      imgArray[7] = new Image
-      imgArray[7].src = "pikky8.webp"
-      cycle();
-      return;
-    }
-    </script>  -->
-
-    <!-- <script>
-
-           $(document).ready(function()
-            {
-                $("#set").click(function()
-                {
-                    $("#mobile-div").toggle(500);
-                })
-                    })
-        &#10084
-    </script> -->
-
-    <!-- <script>
-        function toggleLike(btn)
-        {
-            const icon = btn.querySelector('i');
-            if(btn.classList.contains('liked'))
-            {
-                btn.classList.remove('liked');
-
-                icon.classList.remove('&#10084');
-                icon.classList.add('&#9825');
-            }else
-            {
-                btn.classList.add('liked');
-                icon.classList.remove('&#9825');
-                icon.classList.add('&#10084');
-            }
-        }
-    </script> -->
-
-    <script>
-        function toggleLike(btn)
-        {
-            const icon = btn.querySelector('i');
-            if(btn.classList.contains('liked'))
-            {
-                btn.classList.remove('liked');
-
-                icon.classList.remove('bi-heart-fill');
-                icon.classList.add('bi-heart');
-            }else
-            {
-                btn.classList.add('liked');
-                icon.classList.remove('bi-heart');
-                icon.classList.add('bi-heart-fill');
-            }
-        }
-
-
-
-         function showSidebar()
-        {
-            const sidebar = document.querySelector('.sidebar')
-            sidebar.style.display = 'flex'
-        }
-
-        function hideSidebar()
-        {
-             const sidebar = document.querySelector('.sidebar')
-            sidebar.style.display = 'none'
-        }
-    </script>
+    <title>G-shopping</title>
 </head>
 <body>
     <!-- The header......-->
@@ -132,7 +28,9 @@
             </div>
 
             <ul class="sidebar">
+                <!-- The Closing Navbar Icon -->
                 <li  onclick="hideSidebar()"><span class="fa fa-times nav-close"></span></li>
+                
                 <li><a href="#">Home</a></li>
                 <li><a href="#">Contact</a></li>
                 <li><a href="#">Services</a></li>
@@ -303,6 +201,7 @@
         <!-- The Icons ends here....... -->
 
         
+            <!-- The Opening Navbar Icon for the Mobile -->
             <div class="bars-div">
                 <span class="fa fa-bars nav-menu" onclick="showSidebar()"></span>
             </div>
@@ -775,7 +674,7 @@
         <section>
             <div class="carousel-product">
                 <picture>
-                    <img src="images/necklace.jpeg" alt="">
+                    <img src="images/necklace.jpg" alt="">
                 </picture>
 
                 <div class="details">
@@ -1092,8 +991,6 @@
 
     <footer class="reveal">
         <div class="logo-write">
-
-            
                 <img src="images/LOGO.png" class="logo-in"> 
                 <br><br>
                 <span class="write-in">
@@ -1107,83 +1004,57 @@
                 <span class="social-write">
                     Socials:
                 </span>
-               
-
+                <br><br>
                 <div class="wrap-foot-links">
-                    <div class="foot-link-div">  
-                        <a href="http://www.facebook.com" target="#" class="social-a">
+                    
+                        <a href="http://www.facebook.com" target="_blank" class="social-a">
                             <span class="fab fa-facebook-square"></span>
                         </a>
-                    </div> 
-                    
-                    <div class="foot-link-div">
-                        <a href="http://www.instagram.com" target="#"  class="social-a">
+               
+                        <a href="http://www.instagram.com" target="_blank"  class="social-a">
                             <span class="fab fa-instagram"></span>
                         </a>
-                    </div>
-
-
-                    <div class="foot-link-div">
-                        <a href="www.twitter.com" target="#" class="social-a">
+        
+                        <a href="https://www.twitter.com" target="_blank" class="social-a">
                             <span class="fab fa-twitter"></span>
                         </a>       
-                    </div>
-
-                    <div class="foot-link-div">
-                        <a href="www.whatsapp.com" target="#" class="social-a">
+  
+                        <a href="https://www.whatsapp.com" target="_blank" class="social-a">
                             <span class="fab fa-whatsapp"></span>
                         </a>
-                    </div>
+                   
                 </div>
         </div>
 
-        <div class="inform-div">
-            <span class="inform-write">
-                Services
-            </span>
+        <div class="footer-one">
+                <span class="footer-one-title">Links</span>
+                <ul>
+                    <li class="footer-one-list"><a href="">Home</a></li>
+                    <li class="footer-one-list"><a href="">Pages</a></li>
+                    <li class="footer-one-list"><a href="">Shop</a></li>
+                    <li class="footer-one-list"><a href="">LookBook</a></li>
+                    <li class="footer-one-list"><a href="">Contact</a></li>
+                </ul>
+        </div>
 
-            <br><br>
-
-            <ul">
-                <a href="#" class="foot-link"><li class="the-list">Next level Designs</li></a>
-                <a href="#" class="foot-link"><li class="the-list">Delivery Information</li></a>
-                <a href="#" class="foot-link"><li class="the-list">Fashion</li></a>
-                <a href="#" class="foot-link"><li class="the-list">Clothing and Accessories</li></a>
+        <div class="footer-two">
+            <span class="footer-two-title">Shopping Links</span>
+            <ul>
+                <li><a href="">Categories</a></li>
+                <li><a href="">New Arrivals</a></li>
+                <li><a href="">Best sellers</a></li>
             </ul>
         </div>
 
-        <div class="customer-div">
-            <span class="customer-write">
-                Links
-            </span>
-    
-            <br><br>
-
-            <ul">
-                <a href="#" class="foot-link"><li class="the-list">Home</li></a>
-                <a href="#" class="foot-link"><li class="the-list">Pages</li></a>
-                <a href="#" class="foot-link"><li class="the-list">Shop</li></a>
-                <a href="#" class="foot-link"><li class="the-list">LookBook</li></a>
-                <a href="Contact.html" class="foot-link"><li class="the-list">Contact</li></a>
-            </ul>
-        </div>
-
-        <div class="account-div">
-            <span class="account-write">
-                Contact
-            </span>
-
-            <br><br>
-
-            <ul">
-                <a href="#" class="foot-link"><li class="the-list">No 2, Abija Street,</li></a>
-                <a href="#" class="foot-link the-list">&nbsp;&nbsp;&nbsp;&nbsp;Satellite Town,</a><br>
-                <a href="#" class="foot-link the-list">&nbsp;&nbsp;&nbsp;&nbsp;Lagos.</a>
+        <div class="footer-three">
+            <span class="footer-three-title">Customer Service</span>
+            <ul>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Delivery Info</a></li>
+                <li><a href="#">Return & Exchange</a></li>
             </ul>
         </div>
     </footer>
-
-</div>
 
     <script src="./scrollReveal.js"></script>
     <script type="text/javascript" src="script.js"></script>

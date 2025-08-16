@@ -245,5 +245,24 @@ li:first-child
     
 }
 
+      footer
+      {
+        gap: 10px;
+        flex-flow:wrap column;
+      }
+
+      .wrap-foot-links
+      {
+        width: 100px;
+        flex-flow: row;
+        height: auto;
+        gap: 2px;       
+        /* background-color: red; */
+      }
+
+      .footer-one, .footer-two, .footer-three
+      {
+        display: none;
+      }
 } 
  
